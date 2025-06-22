@@ -16,4 +16,4 @@
 
     - Or run `automate.bat` under `/deps` for the Python dependencies.
 
------------------------[Next (USAGE) >](/Usage)   ------------------------------
+-----------------------[Next (USAGE) >](Usage)   ------------------------------
