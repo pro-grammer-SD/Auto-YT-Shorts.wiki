@@ -1,5 +1,5 @@
 # 🔑 API Keys
-Get a ElevenLabs and Gemini API key and set it to .env from:
+Get a ElevenLabs and Gemini API key and set it to `.env` from:
 - ElevenLabs: https://elevenlabs.io/app/settings/api-keys
 
 - Gemini: https://aistudio.google.com/apikey
