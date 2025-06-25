@@ -1,3 +1,4 @@
 # 🪲Issues
-- Overwrite (--overwrite or -ow) arguement in CLI
-- Folder checking logic
+- Nothing yet...
+
+### 📢 If you get any issues, please report. We always take issues and work on them!
